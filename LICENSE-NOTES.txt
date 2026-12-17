@@ -1,0 +1,5 @@
+This project code is provided as a starter project for personal learning and use.
+Bootstrap is loaded from its official CDN. The design is an original implementation
+inspired by the layout conventions of ThemeWagon portfolio examples; no ThemeWagon
+template source assets are bundled in this ZIP. Check the license of any third-party
+template or asset you separately download before reusing it.
